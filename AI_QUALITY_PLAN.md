@@ -22,6 +22,10 @@ konkreetset AI-tööriista projekti käigus kasutatakse, valisin ikkagi
 konkreetselt Claude Code'i, saab lisada väikese `CLAUDE.md`, mis viitab
 sellele failile.
 
+Lisaks on olemas `.github/copilot-instructions.md`, mis samuti ainult
+viitab `AGENTS.md`-ile — nii leiab GitHub Copilot reeglid üles ka oma
+spetsiifilisest asukohast ning reeglid ise on endiselt ühes kohas.
+
 ## 2. Milliseid kolme kuni viit allikat kasutasid?
 
 1. **agents.md ametlik veebileht** (https://agents.md/) — formaadi
